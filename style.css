@@ -1,0 +1,140 @@
+.modal-overlay {
+  position: fixed;
+  z-index: 55;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.78);
+  backdrop-filter: blur(7px);
+}
+
+.k-gate {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.k-gate-card {
+  width: min(380px, 100%);
+  padding: 32px 26px;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: var(--panel);
+  text-align: center;
+}
+
+.k-gate-card h2 {
+  margin: 0;
+  font-family: "Outfit", sans-serif;
+}
+
+.k-gate-card p {
+  margin: 8px 0 16px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.k-gate-card input {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--ink);
+  color: var(--cream);
+  text-align: center;
+}
+
+.k-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.k-board {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+.k-order-card {
+  display: flex;
+  flex-direction: column;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: var(--panel);
+}
+
+.k-order-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.k-order-id {
+  color: var(--yellow);
+  font-family: "Outfit", sans-serif;
+  font-size: 20px;
+}
+
+.k-status-tag {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--panel-light);
+  color: var(--cream);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.k-items {
+  margin: 12px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.k-items li {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+  font-size: 13px;
+}
+
+.k-items li b {
+  color: var(--yellow);
+}
+
+.k-note {
+  margin: 0 0 10px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: rgba(255, 118, 39, 0.12);
+  color: #ffd3bd;
+  font-size: 12px;
+}
+
+.k-total {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border);
+}
+
+.k-total strong {
+  color: var(--yellow);
+  font-family: "Outfit", sans-serif;
+  font-size: 17px;
+}
+
+.k-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+}

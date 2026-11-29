@@ -1,0 +1,157 @@
+{
+  "settings": {
+    "cafeName": "NightBite",
+    "tagline": "LATE NIGHT HOSTEL DELIVERY",
+    "currency": "₹",
+    "whatsappNumber": "919876543210",
+    "heroImage": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1000&q=80",
+    "menuNote": "Late-night delivery straight to your hostel gate or block. Prices shown in ₹."
+  },
+  "categories": ["Bites", "Burgers", "Pizza", "Drinks", "Desserts"],
+  "items": [
+    {
+      "id": "item-01",
+      "name": "Loaded Peri-Peri Fries",
+      "description": "Crispy golden fries tossed in fiery peri-peri with cheesy hostel-special dip.",
+      "price": 169,
+      "category": "Bites",
+      "image": "https://images.unsplash.com/photo-1576107232684-1279f3908594?auto=format&fit=crop&w=800&q=80",
+      "tag": "ALL-NIGHTER FUEL",
+      "badge": "Crispy & spicy",
+      "veg": true,
+      "available": true
+    },
+    {
+      "id": "item-02",
+      "name": "Crispy Chicken Popcorn",
+      "description": "Bite-sized crunchy chicken strips with smoky chipotle mayo — easy to eat while studying.",
+      "price": 219,
+      "category": "Bites",
+      "image": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=800&q=80",
+      "tag": "ROOMMATE SHARE",
+      "badge": "Zero mess bite",
+      "veg": false,
+      "available": true
+    },
+    {
+      "id": "item-03",
+      "name": "Midnight Paneer Tikka Wrap",
+      "description": "Char-grilled spiced paneer, crunchy onions, and mint mayo rolled in a toasted tortilla.",
+      "price": 229,
+      "category": "Bites",
+      "image": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=800&q=80",
+      "tag": "EXAM FAVOURITE",
+      "badge": "Heavy & filling",
+      "veg": true,
+      "available": true
+    },
+    {
+      "id": "item-04",
+      "name": "NightBite Crunch Burger",
+      "description": "Crunchy herb patty, molten cheddar, jalapenos, and our signature NightBite sauce.",
+      "price": 249,
+      "category": "Burgers",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80",
+      "tag": "NIGHTBITE SIGNATURE",
+      "badge": "Hostel bestseller",
+      "veg": true,
+      "available": true
+    },
+    {
+      "id": "item-05",
+      "name": "2 AM Smoky BBQ Chicken Burger",
+      "description": "Juicy grilled chicken, smoky BBQ glaze, double cheese, and crisp lettuce.",
+      "price": 299,
+      "category": "Burgers",
+      "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80",
+      "tag": "BESTSELLER",
+      "badge": "Smoky & loaded",
+      "veg": false,
+      "available": true
+    },
+    {
+      "id": "item-06",
+      "name": "Double Cheese Melt Burger",
+      "description": "Spiced patty stacked with double cheese slices and tangy garlic mayo.",
+      "price": 279,
+      "category": "Burgers",
+      "image": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=800&q=80",
+      "tag": "CHEESE OVERLOAD",
+      "badge": "Extra cheesy",
+      "veg": true,
+      "available": true
+    },
+    {
+      "id": "item-07",
+      "name": "Hostel Squad Margherita",
+      "description": "Rich tomato sauce, stretchy mozzarella, and oregano baked on a crisp crust.",
+      "price": 299,
+      "category": "Pizza",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+      "tag": "SQUAD PICK",
+      "badge": "6 slices",
+      "veg": true,
+      "available": true
+    },
+    {
+      "id": "item-08",
+      "name": "Firecracker Chicken Pizza",
+      "description": "Spicy chicken chunks, bell peppers, red paprika, and hot molten mozzarella.",
+      "price": 379,
+      "category": "Pizza",
+      "image": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=800&q=80",
+      "tag": "WAKE-UP SPICE",
+      "badge": "For spice lovers",
+      "veg": false,
+      "available": true
+    },
+    {
+      "id": "item-09",
+      "name": "All-Nighter Cold Coffee",
+      "description": "Strong double-shot espresso blended with chilled milk and rich cocoa.",
+      "price": 169,
+      "category": "Drinks",
+      "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80",
+      "tag": "STUDY BOOSTER",
+      "badge": "High caffeine",
+      "veg": true,
+      "available": true
+    },
+    {
+      "id": "item-10",
+      "name": "Mango Chill Cooler",
+      "description": "Sweet mango punch with zesty lime and fizzy soda.",
+      "price": 149,
+      "category": "Drinks",
+      "image": "https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=800&q=80",
+      "tag": "REFRESHING",
+      "badge": "Cool & fruity",
+      "veg": true,
+      "available": true
+    },
+    {
+      "id": "item-11",
+      "name": "Mint Mojito Fizz",
+      "description": "Fresh lemon, crushed mint leaves, and chilled sparkling fizz.",
+      "price": 129,
+      "category": "Drinks",
+      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd47?auto=format&fit=crop&w=800&q=80",
+      "tag": "FEEL-GOOD SIP",
+      "badge": "Super fresh",
+      "veg": true,
+      "available": true
+    },
+    {
+      "id": "item-12",
+      "name": "Hot Choco Lava Cake",
+      "description": "Warm dark chocolate cake with a molten gooey centre for post-exam therapy.",
+      "price": 189,
+      "category": "Desserts",
+      "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80",
+      "tag": "3 AM CRAVING",
+      "badge": "Served warm",
+      "veg": true,
+      "available": true
+    }
+  ]
+}
